@@ -17,12 +17,17 @@
   "type": "module",
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.2-rc.1"
+    "dsh": ">=0.2.2-rc.1 <0.5.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shipyard-products/dsh-daily-backup.git"
   },
   "main": "lib/host.js",
   "exports": {
     ".": "./lib/host.js",
     "./client": "./client.js",
+    "./tenant-s3-target": "./lib/tenant-s3-target.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg",
